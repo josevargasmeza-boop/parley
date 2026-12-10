@@ -62,6 +62,25 @@ npm run dev                    # open http://localhost:3000 and sign in with dem
 
 `npm run seed` is safe to re-run — it deletes and recreates only the demo accounts. Re-run it whenever visitors leave the demo messy.
 
+### 4a-bis. Your own test accounts (your personal email)
+
+```bash
+npm run test-accounts -- you@gmail.com --dry-run                    # preview
+npm run test-accounts -- you@gmail.com --password "Choose-A-Pass-26"
+```
+
+This creates three **already-verified** accounts using "+" aliases, so anything sent to them lands in your inbox:
+
+| Account | Email | Role |
+| --- | --- | --- |
+| Tester One | `you@gmail.com` | user |
+| Tester Two | `you+parley2@gmail.com` | user (use it in a second window) |
+| Tester Admin | `you+admin@gmail.com` | admin |
+
+It also opens a chat between Tester One and Tester Two (and with Maya and Liam if the seed has run). Re-running only resets the password; data is kept. If your email provider doesn't support "+" aliases, pass three addresses: `--emails a@…,b@…,c@…`.
+
+To test the **real sign-up + verification email** flow, register one more alias from the app's sign-up page (e.g. `you+signup@gmail.com`) — the verification link arrives in your inbox.
+
 ### 4b. Push to GitHub
 
 ```bash

@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "test:db": "bash scripts/test-db.sh",
     "seed": "tsx scripts/seed.ts",
-    "screenshots": "python3 scripts/screenshots.py"
+    "screenshots": "python3 scripts/screenshots.py",
+    "test-accounts": "tsx scripts/create-test-accounts.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

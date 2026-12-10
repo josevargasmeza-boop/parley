@@ -15,8 +15,8 @@ import { createClient } from "@supabase/supabase-js";
 import type { Database } from "../src/types/database";
 import { DEMO_ACCOUNTS, DEMO_PASSWORD } from "../src/lib/demo";
 
-config({ path: ".env.local" });
-config();
+config({ path: ".env.local", quiet: true });
+config({ quiet: true });
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;

@@ -201,6 +201,7 @@ npm run dev                       # http://localhost:3000
 | `npm run test:db` | Applies all migrations to a throw-away database on any Postgres 15+ and runs the RLS suite (`DATABASE_URL=postgres://…`) |
 | `npm run typecheck` / `lint` | TypeScript / ESLint |
 | `npm run seed` | Resets and creates the demo data (needs `SUPABASE_SERVICE_ROLE_KEY`) |
+| `npm run test-accounts -- you@gmail.com` | Creates 3 verified personal test accounts (user, second user, admin) on your own email via "+" aliases |
 | `npm run screenshots -- <url>` | Regenerates the README screenshots from a deployment (Playwright) |
 
 ### What the tests cover
