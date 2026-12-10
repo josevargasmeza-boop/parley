@@ -1,0 +1,6 @@
+import { ChatView } from "@/features/chat/components/chat-view";
+
+export default async function ConversationPage({ params }: { params: Promise<{ conversationId: string }> }) {
+  const { conversationId } = await params;
+  return <ChatView key={conversationId} conversationId={conversationId} />;
+}
