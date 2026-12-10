@@ -22,3 +22,11 @@ if (!("IntersectionObserver" in globalThis)) {
 if (!Element.prototype.scrollTo) Element.prototype.scrollTo = function () {};
 if (!URL.createObjectURL) URL.createObjectURL = () => "blob:mock";
 if (!URL.revokeObjectURL) URL.revokeObjectURL = () => {};
+if (!("ResizeObserver" in globalThis)) {
+  class RO {
+    observe() {}
+    unobserve() {}
+    disconnect() {}
+  }
+  Object.assign(globalThis, { ResizeObserver: RO });
+}
