@@ -6,7 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:db": "bash scripts/test-db.sh",
+    "seed": "tsx scripts/seed.ts",
+    "screenshots": "python3 scripts/screenshots.py"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
