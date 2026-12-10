@@ -2,7 +2,7 @@
 
 A production-style, person-to-person chat app built with **Next.js 15, React 19, Supabase (Auth, Postgres + RLS, Realtime, Storage) and TypeScript**. It's a portfolio project: every person and message in the demo is fictional.
 
-**Live demo:** https://YOUR-APP.vercel.app  ← _replace with your Vercel URL after deploying_
+**Live demo:** https://parley-lyart.vercel.app
 
 | Demo account | Email | Password |
 | --- | --- | --- |
