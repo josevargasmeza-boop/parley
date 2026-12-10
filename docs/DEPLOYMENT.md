@@ -62,6 +62,10 @@ npm run dev                    # open http://localhost:3000 and sign in with dem
 
 `npm run seed` is safe to re-run — it deletes and recreates only the demo accounts. Re-run it whenever visitors leave the demo messy.
 
+### 4a (no Node needed). Seed from the SQL Editor
+
+`supabase/seed.sql` does the same as `npm run seed` + `npm run test-accounts` in one go. Paste it into **SQL Editor → New query**, replace `CLAVE_DEMO` (with `parley-demo-2026`), `CLAVE_PERSONAL` (your own password) and `TU_CORREO` (your email) in the settings block, and click **Run**. If Supabase warns about a destructive operation (the script deletes and recreates only its own demo accounts), confirm. Safe to re-run.
+
 ### 4a-bis. Your own test accounts (your personal email)
 
 ```bash
