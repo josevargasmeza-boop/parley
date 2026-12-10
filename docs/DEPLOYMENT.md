@@ -14,12 +14,12 @@ This takes about 20 minutes. You'll need free accounts on [Supabase](https://sup
 
 ## 2. Apply the database migrations
 
-The four files in `supabase/migrations/` create the tables, indexes, RLS policies, RPC functions, Storage buckets and Realtime configuration. Apply them **in filename order**.
+The five files in `supabase/migrations/` create the tables, indexes, RLS policies, RPC functions, Storage buckets and Realtime configuration. Apply them **in filename order**.
 
 **Option A — SQL editor (no tools needed)**
 
 1. Dashboard → **SQL Editor → New query**.
-2. Paste the contents of `20261210000001_schema.sql`, click **Run**. Repeat for `…02_rls.sql`, `…03_functions.sql`, `…04_storage_realtime.sql`.
+2. Paste the contents of `20261210000001_schema.sql`, click **Run**. Repeat for `…02_rls.sql`, `…03_functions.sql`, `…04_storage_realtime.sql`, `…05_explicit_grants.sql`. (Migration 5 makes the app work whether or not "Grant API access to new tables automatically" was ticked when the project was created — leave the defaults.)
 3. Check **Table Editor**: you should see `profiles`, `conversations`, `conversation_members`, `messages`, `blocks`, `reports` — each with an "RLS enabled" badge. **Storage** should list `avatars` (public) and `chat-images` (private).
 
 **Option B — Supabase CLI**
