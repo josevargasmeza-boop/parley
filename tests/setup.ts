@@ -4,7 +4,7 @@ import { afterEach } from "vitest";
 
 afterEach(() => {
   cleanup();
-  localStorage.clear();
+  if (typeof localStorage !== "undefined") localStorage.clear();
 });
 
 // jsdom lacks these browser APIs used by the chat UI.
@@ -19,7 +19,7 @@ if (!("IntersectionObserver" in globalThis)) {
   }
   Object.assign(globalThis, { IntersectionObserver: IO });
 }
-if (!Element.prototype.scrollTo) Element.prototype.scrollTo = function () {};
+if (typeof Element !== "undefined" && !Element.prototype.scrollTo) Element.prototype.scrollTo = function () {};
 if (!URL.createObjectURL) URL.createObjectURL = () => "blob:mock";
 if (!URL.revokeObjectURL) URL.revokeObjectURL = () => {};
 if (!("ResizeObserver" in globalThis)) {

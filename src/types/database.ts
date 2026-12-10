@@ -142,6 +142,8 @@ export type Database = {
           client_id: string;
           body?: string | null;
           image_path?: string | null;
+          /** Only set by the seed script (service role); the app always uses the DB default. */
+          created_at?: string;
         };
         Update: never;
         Relationships: [
